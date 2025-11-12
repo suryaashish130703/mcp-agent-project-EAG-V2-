@@ -6,7 +6,7 @@ MCP Server for Telegram with SSE (Server-Sent Events) Transport
 This file implements the MCP (Model Context Protocol) over Server-Sent Events (SSE) transport.
 This is a proper MCP server that uses FastMCP with SSE transport support.
 
-GitHub Link: https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/mcp_server_telegram_sse_server.py
+GitHub Link: https://github.com/suryaashish130703/mcp-agent-project-EAG-V2-/blob/main/mcp_server_telegram_sse_server.py
 
 Usage:
     python mcp_server_telegram_sse_server.py sse    # Run with SSE transport

@@ -6,7 +6,7 @@ An AI agent that uses Model Context Protocol (MCP) servers to interact with Tele
 
 **The MCP SSE Server file is located at:**
 - **File:** [`mcp_server_telegram_sse_server.py`](mcp_server_telegram_sse_server.py)
-- **GitHub Link:** `https://github.com/YOUR_USERNAME/YOUR_REPO/blob/main/mcp_server_telegram_sse_server.py`
+- **GitHub Link:** `https://github.com/suryaashish130703/mcp-agent-project-EAG-V2-/blob/main/mcp_server_telegram_sse_server.py`
 
 This file implements the MCP protocol over Server-Sent Events (SSE) transport, as required by the assignment.
 
